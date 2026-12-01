@@ -1,0 +1,10 @@
+{
+  "name": "reading-month-ai",
+  "private": true,
+  "type": "module",
+  "description": "COSMO 读书月 AI 导读员 Worker（只留本地，不发布 npm 包）",
+  "scripts": {
+    "check": "for f in src/*.js; do node --check \"$f\" || exit 1; done",
+    "test": "node tools/agent-test.mjs"
+  }
+}
